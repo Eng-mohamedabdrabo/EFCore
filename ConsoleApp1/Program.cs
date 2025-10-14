@@ -1,10 +1,12 @@
-﻿namespace ConsoleApp1
+﻿using ConsoleApp1.data;
+
+namespace ConsoleApp1
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            using AppDbContext dbContext = new AppDbContext();
         }
     }
 }

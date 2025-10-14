@@ -6,7 +6,13 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1.Models.Airline
 {
-    internal class Route
+    public class Route
     {
+        public int Id { get; set; }
+        public int Distance { get; set; }
+        public string Destination { get; set; }
+        public string Origin { get; set; }
+        public string Classification { get; set; }
     }
+
 }

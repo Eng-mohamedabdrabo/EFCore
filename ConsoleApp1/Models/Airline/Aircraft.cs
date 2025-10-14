@@ -6,7 +6,16 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1.Models.Airline
 {
-    internal class Aircraft
+    public class Aircraft
     {
+        public int Id { get; set; }
+        public int Capacity { get; set; }
+        public string Model { get; set; }
+        public string Maj_Pilot { get; set; }
+        public string Assistant { get; set; }
+        public string Host1 { get; set; }
+        public string Host2 { get; set; }
+        public int AL_Id { get; set; }
     }
+
 }

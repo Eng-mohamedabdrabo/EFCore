@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1.Models.Airline
 {
-    internal class Airline_Phones
+    public class Airline_Phones
     {
+        public int AL_Id { get; set; }
+        public string Phones { get; set; }
     }
+
 }

@@ -6,7 +6,17 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1.Models.Airline
 {
-    internal class Employee
+    public class Employee
     {
+        public int Id { get; set; }
+        public string Name { get; set; }
+        public string Address { get; set; }
+        public string Gender { get; set; }
+        public string Position { get; set; }
+        public int BD_Year { get; set; }
+        public int BD_Month { get; set; }
+        public int BD_Day { get; set; }
+        public int AL_Id { get; set; }
     }
+
 }
